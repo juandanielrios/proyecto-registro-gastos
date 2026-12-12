@@ -1,0 +1,12 @@
+[
+    {
+        "descripcion": "gasolina",
+        "monto": 20000.0,
+        "categoria": "transporte"
+    },
+    {
+        "descripcion": "almuerzo",
+        "monto": 16000.0,
+        "categoria": "alimentación"
+    }
+]
